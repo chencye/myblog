@@ -5,6 +5,7 @@ import { viteBundler } from '@vuepress/bundler-vite'
 
 export default defineUserConfig({
   lang: 'zh-cn',
+  base: '/myblog/',
 
   title: '云原生技术分享',
   description: 'My first VuePress Site',
