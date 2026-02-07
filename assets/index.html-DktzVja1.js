@@ -1,0 +1,1 @@
+import{_ as e,c as t,o as a}from"./app-CzpCjyvV.js";const c={};function r(o,n){return a(),t("div")}const l=e(c,[["render",r]]),i=JSON.parse('{"path":"/tag/","title":"Tags","lang":"zh-cn","frontmatter":{"title":"Tags","sidebar":false,"blog":{"type":"category","key":"tag"},"layout":"Tag"},"headers":[],"git":{},"filePathRelative":null,"excerpt":""}');export{l as comp,i as data};
